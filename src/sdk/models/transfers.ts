@@ -187,7 +187,8 @@ export enum EmbeddedLinkRemediationStatusReason {
 	FailedToResolveUrl = 'failed_to_resolve_url',
 	FailedToMatchItem = 'failed_to_match_item',
 	InvalidSourceItem = 'invalid_source_item',
-	InvalidDestinationItem = 'invalid_destination_item'
+	InvalidDestinationItem = 'invalid_destination_item',
+	DestinationItemModified = 'destination_item_modified'
 }
 
 export interface TransferSecurityMapping extends IEntityIdentifier<string> {
